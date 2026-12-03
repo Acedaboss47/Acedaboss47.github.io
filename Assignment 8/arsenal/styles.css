@@ -1,0 +1,51 @@
+body {
+  background-color: white;
+  color: black;
+  font-family: 'Roboto', sans-serif;
+  margin: 40px;
+}
+
+h1 {
+  color: darkred;
+  font-family: 'Oswald', sans-serif;
+
+}
+
+h2 {
+  color: darkred;
+  font-family: 'Oswald', sans-serif;
+
+}
+
+a {
+  color: darkred;
+}
+
+a:hover {
+  color: black;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 30px;
+}
+
+.logo-link {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+}
+
+header {
+  padding-right: 150px;
+}
+
+article img {
+  max-width: 100%;
+  height: auto;
+}
+
+footer {
+  margin-top: 40px;
+}

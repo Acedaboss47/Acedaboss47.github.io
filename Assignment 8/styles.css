@@ -1,0 +1,38 @@
+    @font-face {
+        font-family: 'Hussar';
+        src: url('fonts/HussarBoldWeb-bf92.woff') format('woff');
+    }
+
+    body {
+        background-color: black;
+        color: white;
+        font-family: Helvetica, sans-serif;
+    }
+
+    h1 {
+        font-family: 'Hussar', sans-serif;
+        color: purple;
+    }
+
+    a {
+        color: white;
+    }
+
+.logo-link {
+    display: inline-block;
+    color: purple;
+}
+
+.logo-link svg {
+  width: 120px;
+  height: auto;
+  display: block;
+}
+
+.logo-link:hover {
+  color: hotpink;
+}
+
+.logo-link:active {
+  color: red;
+}
